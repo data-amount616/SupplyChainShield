@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\fhe-demo\components-profile-order\shared.adoc
+// Generated at: 2025-12-10T13:05:17.843Z
