@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\fhe-demo\common.adoc
+// Generated at: 2025-12-10T13:05:17.828Z
